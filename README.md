@@ -15,3 +15,8 @@ Exported North region sales to data/north_sales.csv (3 rows).
 
 pip install -r requirements.txt
 Open notebook in VS Code, select venv kernel, click Run All.
+
+## Week 1 Day 2
+
+- File: queries_day2.sql
+- Covered INNER, LEFT, RIGHT, FULL OUTER JOIN, duplicate fix using DISTINCT, and self-join for employee-manager.
