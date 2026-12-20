@@ -56,3 +56,14 @@ Flag note: No Week 1 criterion was found unmet due to missing data in the audit.
 3. We need to find which cohort brings in the most lifetime revenue and support that finding with statistics. Quote: "highest-LTV cohort identified with statistical justification"
 4. We need to suggest three ways to bring in new customers, based on evidence in the data. Quote: "3 acquisition channel recommendations backed by data"
 5. We need to first check the orders, customer, and product files provided to us for their contents and quality problems. Quote: "Inventory the TravelNest OTA data pack"
+
+## Task 3: Acceptance Criteria Mapping
+
+| Criterion                                                    | Week   | Evidence that will prove it                                                             | Status              |
+| ------------------------------------------------------------ | ------ | --------------------------------------------------------------------------------------- | ------------------- |
+| Cohort heatmap with 12 monthly cohorts                       | Week 2 | charts.py cohort function, chart_cohort_heatmap.png                                     | Planned, can be met |
+| Retention rates accurate to ±1%                              | Week 2 | Retention table output from analysis.py, checked against da_b2b_orders.csv totals       | Planned, can be met |
+| Highest-LTV cohort identified with statistical justification | Week 2 | LTV by cohort output and statistical test in analysis.py, summary in README             | Planned, can be met |
+| 3 acquisition channel recommendations backed by data         | Week 3 | Channel summary from da_customer_profiles.csv, channel chart, recommendations in README | Planned, can be met |
+
+Flag: No criterion found that cannot be met with the given data, because orders have dates, customer, and revenue, and customers have channel details.
