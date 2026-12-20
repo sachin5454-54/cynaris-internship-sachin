@@ -48,3 +48,11 @@ Flag note: No Week 1 criterion was found unmet due to missing data in the audit.
 | da_b2b_orders.csv        | 600 rows, 13 columns, order dates 2023-01-01 to 2024-12-31, customer and revenue details | 0 duplicates, 0 nulls, revenue outliers found and saved in outliers.csv | Cohort heatmap, retention rates, highest-LTV cohort                                         |
 | da_customer_profiles.csv | 200 rows, 10 columns, customer, city and acquisition channel details                     | 0 duplicates, 0 nulls                                                   | Cohort assignment, retention rates, highest-LTV cohort, acquisition channel recommendations |
 | da_product_catalogue.csv | 50 rows, 7 columns, product and category details                                         | 0 duplicates, 0 nulls                                                   | Revenue by category analysis, product context for LTV. Not directly used for cohort dates   |
+
+## Brief Restatement
+
+1. We need to group customers by the month of their first order and see how many of them come back in later months. Quote: "Cohort heatmap with 12 monthly cohorts"
+2. We need to calculate those return rates carefully so they are accurate enough to trust. Quote: "retention rates accurate to ±1%"
+3. We need to find which cohort brings in the most lifetime revenue and support that finding with statistics. Quote: "highest-LTV cohort identified with statistical justification"
+4. We need to suggest three ways to bring in new customers, based on evidence in the data. Quote: "3 acquisition channel recommendations backed by data"
+5. We need to first check the orders, customer, and product files provided to us for their contents and quality problems. Quote: "Inventory the TravelNest OTA data pack"
