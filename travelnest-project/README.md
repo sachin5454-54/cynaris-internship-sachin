@@ -40,3 +40,11 @@
 | Criteria that cannot be met with given data | Week 1 | None found during audit                                                                                 | No flag       |
 
 Flag note: No Week 1 criterion was found unmet due to missing data in the audit.
+
+## File Inventory and Deliverable Support
+
+| File                     | Contains                                                                                 | Quality problems                                                        | Supports                                                                                    |
+| ------------------------ | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| da_b2b_orders.csv        | 600 rows, 13 columns, order dates 2023-01-01 to 2024-12-31, customer and revenue details | 0 duplicates, 0 nulls, revenue outliers found and saved in outliers.csv | Cohort heatmap, retention rates, highest-LTV cohort                                         |
+| da_customer_profiles.csv | 200 rows, 10 columns, customer, city and acquisition channel details                     | 0 duplicates, 0 nulls                                                   | Cohort assignment, retention rates, highest-LTV cohort, acquisition channel recommendations |
+| da_product_catalogue.csv | 50 rows, 7 columns, product and category details                                         | 0 duplicates, 0 nulls                                                   | Revenue by category analysis, product context for LTV. Not directly used for cohort dates   |
