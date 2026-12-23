@@ -1,0 +1,4 @@
+Dataset,Rows Before,Rows After,Nulls Before,Nulls After,Duplicates Before,Duplicates After,Outlier Rows
+Orders,600,600,0,0,0,0,3
+Customers,200,200,0,0,0,0,
+Products,50,50,0,0,0,0,

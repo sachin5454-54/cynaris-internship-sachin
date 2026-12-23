@@ -1,0 +1,4 @@
+order_id,buyer_id,seller_id,category,order_date,quantity_units,unit_price_inr,total_value_inr,payment_terms,delivery_days,on_time_delivery,return_qty,repeat_buyer
+B2B-00009,BUY-0045,SEL-0040,Electronic Components,2024-10-27,4797,4919.35,23598121.95,LC,36,1,25,0
+B2B-00320,BUY-0159,SEL-0063,Office Supplies,2024-03-02,4948,4927.29,24380230.92,30 Days Net,33,1,26,0
+B2B-00518,BUY-0171,SEL-0034,Industrial Machinery,2023-09-16,4673,4968.49,23217753.77,Advance,25,1,32,0
