@@ -1,0 +1,87 @@
+
+ORDERS
+Shape: (600, 13)
+Columns: ['order_id', 'buyer_id', 'seller_id', 'category', 'order_date', 'quantity_units', 'unit_price_inr', 'total_value_inr', 'payment_terms', 'delivery_days', 'on_time_delivery', 'return_qty', 'repeat_buyer']
+Duplicates: 0
+Nulls:
+order_id            0
+buyer_id            0
+seller_id           0
+category            0
+order_date          0
+quantity_units      0
+unit_price_inr      0
+total_value_inr     0
+payment_terms       0
+delivery_days       0
+on_time_delivery    0
+return_qty          0
+repeat_buyer        0
+dtype: int64
+Dtypes:
+order_id                str
+buyer_id                str
+seller_id               str
+category                str
+order_date              str
+quantity_units        int64
+unit_price_inr      float64
+total_value_inr     float64
+payment_terms           str
+delivery_days         int64
+on_time_delivery      int64
+return_qty            int64
+repeat_buyer          int64
+dtype: object
+
+CUSTOMERS
+Shape: (200, 10)
+Columns: ['Customer_ID', 'City', 'Age_Band', 'Gender', 'Acquisition_Channel', 'First_Purchase_Date', 'Total_Orders', 'Total_Revenue', 'Last_Purchase_Date', 'Churned']
+Duplicates: 0
+Nulls:
+Customer_ID            0
+City                   0
+Age_Band               0
+Gender                 0
+Acquisition_Channel    0
+First_Purchase_Date    0
+Total_Orders           0
+Total_Revenue          0
+Last_Purchase_Date     0
+Churned                0
+dtype: int64
+Dtypes:
+Customer_ID              str
+City                     str
+Age_Band                 str
+Gender                   str
+Acquisition_Channel      str
+First_Purchase_Date      str
+Total_Orders           int64
+Total_Revenue          int64
+Last_Purchase_Date       str
+Churned                int64
+dtype: object
+
+PRODUCTS
+Shape: (50, 7)
+Columns: ['Product_ID', 'Name', 'Category', 'MRP', 'COGS', 'Stock_Units', 'Avg_Monthly_Sales']
+Duplicates: 0
+Nulls:
+Product_ID           0
+Name                 0
+Category             0
+MRP                  0
+COGS                 0
+Stock_Units          0
+Avg_Monthly_Sales    0
+dtype: int64
+Dtypes:
+Product_ID             str
+Name                   str
+Category               str
+MRP                  int64
+COGS                 int64
+Stock_Units          int64
+Avg_Monthly_Sales    int64
+dtype: object
